@@ -1,0 +1,8 @@
+{
+  "model": "NousResearch/Llama-2-7b-hf",
+  "layer": 8,
+  "n_tokens": 130758,
+  "n_lines": 2848,
+  "d_model": 4096,
+  "source": "wikitext-2-raw"
+}

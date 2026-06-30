@@ -1,0 +1,21 @@
+{
+  "model": "NousResearch/Llama-2-7b-hf",
+  "n_words": 6001,
+  "n_frames": 5,
+  "frames": [
+    "The word is {}",
+    "Here is a word: {}",
+    "I am thinking of the word {}",
+    "Consider the word {}",
+    "An example of a word is {}"
+  ],
+  "shape": [
+    6001,
+    33,
+    4096
+  ],
+  "layers": 33,
+  "d_model": 4096,
+  "position": "word_token",
+  "aggregation": "frame_mean"
+}

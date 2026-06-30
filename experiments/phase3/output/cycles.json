@@ -1,0 +1,1762 @@
+[
+  {
+    "words_cyclic": [
+      "largest",
+      "longest",
+      "oldest",
+      "earliest",
+      "lowest",
+      "highest",
+      "greatest",
+      "biggest"
+    ],
+    "stability": 1.0,
+    "flow_best": 0.6219663388640377,
+    "n_active": 8,
+    "best_layer": 16,
+    "active_layers": [
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22
+    ]
+  },
+  {
+    "words_cyclic": [
+      "extending",
+      "extend",
+      "extension",
+      "expansion",
+      "expand",
+      "expanded",
+      "extended"
+    ],
+    "stability": 1.0,
+    "flow_best": 0.5376923318851383,
+    "n_active": 12,
+    "best_layer": 30,
+    "active_layers": [
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30
+    ]
+  },
+  {
+    "words_cyclic": [
+      "suppose",
+      "supposed",
+      "assumed",
+      "assuming",
+      "Assuming",
+      "assume",
+      "Assume",
+      "imagine",
+      "Suppose"
+    ],
+    "stability": 1.0,
+    "flow_best": 0.5340997594724654,
+    "n_active": 8,
+    "best_layer": 6,
+    "active_layers": [
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      28,
+      30
+    ]
+  },
+  {
+    "words_cyclic": [
+      "Edition",
+      "edition",
+      "variety",
+      "variation",
+      "variations",
+      "versions",
+      "version",
+      "Version"
+    ],
+    "stability": 1.0,
+    "flow_best": 0.5277305100504791,
+    "n_active": 4,
+    "best_layer": 30,
+    "active_layers": [
+      24,
+      26,
+      28,
+      30
+    ]
+  },
+  {
+    "words_cyclic": [
+      "politics",
+      "political",
+      "Political",
+      "Author",
+      "author",
+      "authors",
+      "writers",
+      "writer",
+      "artists",
+      "artist",
+      "journalist",
+      "lawyer",
+      "politician"
+    ],
+    "stability": 1.0,
+    "flow_best": 0.5076171343571361,
+    "n_active": 7,
+    "best_layer": 14,
+    "active_layers": [
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20
+    ]
+  },
+  {
+    "words_cyclic": [
+      "Set",
+      "Sort",
+      "sort",
+      "sorts",
+      "kinds",
+      "sets",
+      "set"
+    ],
+    "stability": 1.0,
+    "flow_best": 0.507573756609134,
+    "n_active": 5,
+    "best_layer": 10,
+    "active_layers": [
+      6,
+      8,
+      10,
+      12,
+      16
+    ]
+  },
+  {
+    "words_cyclic": [
+      "families",
+      "classes",
+      "categories",
+      "category",
+      "Category",
+      "Group",
+      "group",
+      "groups"
+    ],
+    "stability": 1.0,
+    "flow_best": 0.4932632431492905,
+    "n_active": 7,
+    "best_layer": 12,
+    "active_layers": [
+      10,
+      12,
+      14,
+      16,
+      26,
+      28,
+      30
+    ]
+  },
+  {
+    "words_cyclic": [
+      "unnecessary",
+      "necessary",
+      "powerful",
+      "valuable",
+      "helpful",
+      "useful",
+      "useless"
+    ],
+    "stability": 1.0,
+    "flow_best": 0.48419213692837354,
+    "n_active": 10,
+    "best_layer": 18,
+    "active_layers": [
+      2,
+      4,
+      14,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30
+    ]
+  },
+  {
+    "words_cyclic": [
+      "efficient",
+      "effective",
+      "exact",
+      "precise",
+      "accurate",
+      "accuracy",
+      "efficiency"
+    ],
+    "stability": 1.0,
+    "flow_best": 0.4740588584363882,
+    "n_active": 10,
+    "best_layer": 16,
+    "active_layers": [
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      30
+    ]
+  },
+  {
+    "words_cyclic": [
+      "increases",
+      "increased",
+      "improved",
+      "improvements",
+      "improvement",
+      "improve",
+      "decrease",
+      "increase"
+    ],
+    "stability": 1.0,
+    "flow_best": 0.44083927774384796,
+    "n_active": 5,
+    "best_layer": 10,
+    "active_layers": [
+      4,
+      6,
+      10,
+      12,
+      14
+    ]
+  },
+  {
+    "words_cyclic": [
+      "quality",
+      "principal",
+      "principle",
+      "principles",
+      "values",
+      "value",
+      "Value"
+    ],
+    "stability": 1.0,
+    "flow_best": 0.4278045083739856,
+    "n_active": 4,
+    "best_layer": 10,
+    "active_layers": [
+      8,
+      10,
+      12,
+      14
+    ]
+  },
+  {
+    "words_cyclic": [
+      "external",
+      "External",
+      "outer",
+      "Inner",
+      "inner",
+      "interior",
+      "internal"
+    ],
+    "stability": 1.0,
+    "flow_best": 0.4225957675275006,
+    "n_active": 5,
+    "best_layer": 16,
+    "active_layers": [
+      6,
+      10,
+      16,
+      18,
+      20
+    ]
+  },
+  {
+    "words_cyclic": [
+      "hate",
+      "fear",
+      "anger",
+      "angry",
+      "anxious",
+      "eager",
+      "keen",
+      "Love",
+      "love"
+    ],
+    "stability": 1.0,
+    "flow_best": 0.4187072588615526,
+    "n_active": 4,
+    "best_layer": 30,
+    "active_layers": [
+      24,
+      26,
+      28,
+      30
+    ]
+  },
+  {
+    "words_cyclic": [
+      "nose",
+      "mouth",
+      "tongue",
+      "toe",
+      "foot",
+      "Foot",
+      "Ear",
+      "ear",
+      "eye",
+      "Face",
+      "face"
+    ],
+    "stability": 1.0,
+    "flow_best": 0.41093560523205913,
+    "n_active": 3,
+    "best_layer": 8,
+    "active_layers": [
+      6,
+      8,
+      16
+    ]
+  },
+  {
+    "words_cyclic": [
+      "Golden",
+      "silver",
+      "Silver",
+      "bronze",
+      "Iron",
+      "iron",
+      "Metal",
+      "metal",
+      "steel",
+      "coal",
+      "oil",
+      "gold",
+      "Gold",
+      "golden"
+    ],
+    "stability": 1.0,
+    "flow_best": 0.39836306503160335,
+    "n_active": 3,
+    "best_layer": 12,
+    "active_layers": [
+      8,
+      10,
+      12
+    ]
+  },
+  {
+    "words_cyclic": [
+      "Major",
+      "major",
+      "Minor",
+      "minor",
+      "minimal",
+      "minimum",
+      "maximum",
+      "general",
+      "General"
+    ],
+    "stability": 1.0,
+    "flow_best": 0.3831116748741906,
+    "n_active": 3,
+    "best_layer": 12,
+    "active_layers": [
+      10,
+      12,
+      14
+    ]
+  },
+  {
+    "words_cyclic": [
+      "wishes",
+      "wish",
+      "wondering",
+      "expecting",
+      "hoping",
+      "hoped",
+      "hopes"
+    ],
+    "stability": 1.0,
+    "flow_best": 0.36396613725550714,
+    "n_active": 4,
+    "best_layer": 18,
+    "active_layers": [
+      16,
+      18,
+      28,
+      30
+    ]
+  },
+  {
+    "words_cyclic": [
+      "communication",
+      "collaboration",
+      "participation",
+      "contribution",
+      "contributions",
+      "contribute",
+      "relate",
+      "communicate"
+    ],
+    "stability": 0.953125,
+    "flow_best": 0.6027474398760133,
+    "n_active": 16,
+    "best_layer": 18,
+    "active_layers": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32
+    ]
+  },
+  {
+    "words_cyclic": [
+      "forgot",
+      "forgotten",
+      "ignored",
+      "avoided",
+      "denied",
+      "refused",
+      "rejected",
+      "reject",
+      "forget"
+    ],
+    "stability": 0.9316239316239316,
+    "flow_best": 0.39280112263325306,
+    "n_active": 13,
+    "best_layer": 10,
+    "active_layers": [
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32
+    ]
+  },
+  {
+    "words_cyclic": [
+      "employed",
+      "deployed",
+      "implemented",
+      "implement",
+      "implementation",
+      "execution",
+      "executed",
+      "engaged"
+    ],
+    "stability": 0.925,
+    "flow_best": 0.48307320670721415,
+    "n_active": 10,
+    "best_layer": 16,
+    "active_layers": [
+      8,
+      10,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28
+    ]
+  },
+  {
+    "words_cyclic": [
+      "blocking",
+      "blocked",
+      "locked",
+      "lock",
+      "Lock",
+      "Block",
+      "block",
+      "blocks"
+    ],
+    "stability": 0.875,
+    "flow_best": 0.5186785793130324,
+    "n_active": 6,
+    "best_layer": 12,
+    "active_layers": [
+      8,
+      10,
+      12,
+      14,
+      16,
+      32
+    ]
+  },
+  {
+    "words_cyclic": [
+      "answers",
+      "answer",
+      "Answer",
+      "responses",
+      "response",
+      "Response",
+      "respond",
+      "react",
+      "React",
+      "reaction",
+      "Solution",
+      "solution",
+      "solutions"
+    ],
+    "stability": 0.8615384615384615,
+    "flow_best": 0.3817309441190518,
+    "n_active": 5,
+    "best_layer": 28,
+    "active_layers": [
+      18,
+      24,
+      26,
+      28,
+      30
+    ]
+  },
+  {
+    "words_cyclic": [
+      "effects",
+      "impact",
+      "influence",
+      "influenced",
+      "inspired",
+      "affected",
+      "affect",
+      "Effect",
+      "effect"
+    ],
+    "stability": 0.8447293447293447,
+    "flow_best": 0.5240825389685793,
+    "n_active": 13,
+    "best_layer": 20,
+    "active_layers": [
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28
+    ]
+  },
+  {
+    "words_cyclic": [
+      "google",
+      "Google",
+      "Disney",
+      "Microsoft",
+      "Windows",
+      "Android",
+      "android",
+      "ios",
+      "laptop",
+      "iphone",
+      "twitter",
+      "Twitter",
+      "facebook",
+      "Facebook"
+    ],
+    "stability": 0.8392857142857143,
+    "flow_best": 0.4702376531166625,
+    "n_active": 8,
+    "best_layer": 30,
+    "active_layers": [
+      6,
+      8,
+      10,
+      22,
+      24,
+      26,
+      28,
+      30
+    ]
+  },
+  {
+    "words_cyclic": [
+      "dogs",
+      "dog",
+      "Dog",
+      "cat",
+      "Cat",
+      "Rat",
+      "rat",
+      "Bat",
+      "bat",
+      "horse",
+      "horses"
+    ],
+    "stability": 0.8363636363636363,
+    "flow_best": 0.402201272573434,
+    "n_active": 5,
+    "best_layer": 10,
+    "active_layers": [
+      6,
+      8,
+      10,
+      12,
+      14
+    ]
+  },
+  {
+    "words_cyclic": [
+      "Hand",
+      "hand",
+      "hands",
+      "finger",
+      "fingers",
+      "teeth",
+      "legs",
+      "feet",
+      "foot",
+      "Foot",
+      "head",
+      "Head"
+    ],
+    "stability": 0.8222222222222222,
+    "flow_best": 0.5881920407782456,
+    "n_active": 10,
+    "best_layer": 16,
+    "active_layers": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      22
+    ]
+  },
+  {
+    "words_cyclic": [
+      "worked",
+      "walked",
+      "lived",
+      "laughed",
+      "loved",
+      "liked",
+      "enjoyed",
+      "served",
+      "played"
+    ],
+    "stability": 0.8222222222222222,
+    "flow_best": 0.3861356393641609,
+    "n_active": 6,
+    "best_layer": 20,
+    "active_layers": [
+      16,
+      20,
+      22,
+      26,
+      28,
+      30
+    ]
+  },
+  {
+    "words_cyclic": [
+      "delivered",
+      "served",
+      "demanded",
+      "claimed",
+      "declared",
+      "announced",
+      "revealed",
+      "released",
+      "issued"
+    ],
+    "stability": 0.8222222222222221,
+    "flow_best": 0.5056955268041432,
+    "n_active": 6,
+    "best_layer": 4,
+    "active_layers": [
+      2,
+      4,
+      6,
+      16,
+      18,
+      20
+    ]
+  },
+  {
+    "words_cyclic": [
+      "measure",
+      "measured",
+      "calculated",
+      "estimated",
+      "estimate",
+      "estimates",
+      "measurements",
+      "measures",
+      "measurement"
+    ],
+    "stability": 0.8222222222222221,
+    "flow_best": 0.4533372001273169,
+    "n_active": 10,
+    "best_layer": 30,
+    "active_layers": [
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30
+    ]
+  },
+  {
+    "words_cyclic": [
+      "pulled",
+      "drawn",
+      "thrown",
+      "rolled",
+      "rolling",
+      "floating",
+      "flying",
+      "lifted",
+      "moved",
+      "pushed",
+      "picked"
+    ],
+    "stability": 0.8181818181818182,
+    "flow_best": 0.5091921104058308,
+    "n_active": 3,
+    "best_layer": 14,
+    "active_layers": [
+      12,
+      14,
+      16
+    ]
+  },
+  {
+    "words_cyclic": [
+      "which",
+      "Which",
+      "Each",
+      "Another",
+      "This",
+      "That",
+      "that"
+    ],
+    "stability": 0.8129870129870129,
+    "flow_best": 0.6684959846406668,
+    "n_active": 11,
+    "best_layer": 20,
+    "active_layers": [
+      6,
+      10,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32
+    ]
+  },
+  {
+    "words_cyclic": [
+      "over",
+      "out",
+      "off",
+      "Out",
+      "Off",
+      "Over",
+      "Under",
+      "under"
+    ],
+    "stability": 0.8125,
+    "flow_best": 0.48705930926837915,
+    "n_active": 4,
+    "best_layer": 10,
+    "active_layers": [
+      8,
+      10,
+      12,
+      14
+    ]
+  },
+  {
+    "words_cyclic": [
+      "end",
+      "ending",
+      "finishing",
+      "finished",
+      "completed",
+      "concluded",
+      "ended",
+      "ends"
+    ],
+    "stability": 0.8125,
+    "flow_best": 0.46976080075900956,
+    "n_active": 9,
+    "best_layer": 16,
+    "active_layers": [
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20
+    ]
+  },
+  {
+    "words_cyclic": [
+      "sons",
+      "daughter",
+      "daughters",
+      "brothers",
+      "Brothers",
+      "brother",
+      "sister",
+      "Sister",
+      "Son",
+      "son"
+    ],
+    "stability": 0.7999999999999999,
+    "flow_best": 0.37655116071556466,
+    "n_active": 4,
+    "best_layer": 18,
+    "active_layers": [
+      8,
+      12,
+      16,
+      18
+    ]
+  },
+  {
+    "words_cyclic": [
+      "ship",
+      "boat",
+      "vehicle",
+      "vehicles",
+      "cars",
+      "boats",
+      "ships"
+    ],
+    "stability": 0.7857142857142857,
+    "flow_best": 0.5494610098279596,
+    "n_active": 4,
+    "best_layer": 30,
+    "active_layers": [
+      18,
+      28,
+      30,
+      32
+    ]
+  },
+  {
+    "words_cyclic": [
+      "comparing",
+      "compared",
+      "combined",
+      "combination",
+      "combine",
+      "mixture",
+      "comparison",
+      "compare"
+    ],
+    "stability": 0.7857142857142857,
+    "flow_best": 0.40708457149193145,
+    "n_active": 7,
+    "best_layer": 28,
+    "active_layers": [
+      12,
+      14,
+      22,
+      24,
+      26,
+      28,
+      30
+    ]
+  },
+  {
+    "words_cyclic": [
+      "Our",
+      "The",
+      "Their",
+      "His",
+      "his",
+      "their",
+      "your",
+      "our",
+      "Your"
+    ],
+    "stability": 0.7817460317460317,
+    "flow_best": 0.45419331190505396,
+    "n_active": 8,
+    "best_layer": 8,
+    "active_layers": [
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      32
+    ]
+  },
+  {
+    "words_cyclic": [
+      "ones",
+      "males",
+      "whites",
+      "waters",
+      "fires",
+      "sides",
+      "codes",
+      "sees"
+    ],
+    "stability": 0.775,
+    "flow_best": 0.46045388496125744,
+    "n_active": 5,
+    "best_layer": 26,
+    "active_layers": [
+      22,
+      24,
+      26,
+      28,
+      30
+    ]
+  },
+  {
+    "words_cyclic": [
+      "execution",
+      "presentation",
+      "installation",
+      "install",
+      "Install",
+      "implement",
+      "implementation"
+    ],
+    "stability": 0.7714285714285712,
+    "flow_best": 0.4405420364043342,
+    "n_active": 6,
+    "best_layer": 10,
+    "active_layers": [
+      10,
+      12,
+      14,
+      16,
+      28,
+      30
+    ]
+  },
+  {
+    "words_cyclic": [
+      "military",
+      "Military",
+      "Political",
+      "political",
+      "politics",
+      "politician",
+      "journalist",
+      "lawyer",
+      "police",
+      "Police",
+      "medical",
+      "Medical"
+    ],
+    "stability": 0.7698412698412698,
+    "flow_best": 0.5018172930406547,
+    "n_active": 7,
+    "best_layer": 14,
+    "active_layers": [
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20
+    ]
+  },
+  {
+    "words_cyclic": [
+      "relatives",
+      "relations",
+      "relationship",
+      "relationships",
+      "relation",
+      "connections",
+      "connection",
+      "Connection",
+      "connect",
+      "Connect",
+      "interact",
+      "interactive",
+      "interaction",
+      "interactions",
+      "transaction",
+      "transactions"
+    ],
+    "stability": 0.7642045454545454,
+    "flow_best": 0.48797644938949297,
+    "n_active": 12,
+    "best_layer": 28,
+    "active_layers": [
+      2,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30
+    ]
+  },
+  {
+    "words_cyclic": [
+      "Sand",
+      "sand",
+      "Snow",
+      "snow",
+      "Rain",
+      "rain",
+      "sun",
+      "Sun",
+      "moon",
+      "Moon",
+      "sky",
+      "Sky",
+      "land",
+      "Land"
+    ],
+    "stability": 0.7619047619047619,
+    "flow_best": 0.44029777205095155,
+    "n_active": 3,
+    "best_layer": 20,
+    "active_layers": [
+      10,
+      20,
+      22
+    ]
+  },
+  {
+    "words_cyclic": [
+      "was",
+      "did",
+      "Did",
+      "Was",
+      "Has",
+      "Had",
+      "had",
+      "has"
+    ],
+    "stability": 0.75,
+    "flow_best": 0.43533076966259643,
+    "n_active": 3,
+    "best_layer": 6,
+    "active_layers": [
+      6,
+      8,
+      10
+    ]
+  },
+  {
+    "words_cyclic": [
+      "images",
+      "picture",
+      "image",
+      "Image",
+      "Picture",
+      "Pictures",
+      "pictures"
+    ],
+    "stability": 0.7397959183673471,
+    "flow_best": 0.5521353742239031,
+    "n_active": 8,
+    "best_layer": 32,
+    "active_layers": [
+      4,
+      6,
+      8,
+      10,
+      14,
+      16,
+      18,
+      32
+    ]
+  },
+  {
+    "words_cyclic": [
+      "advice",
+      "advise",
+      "measure",
+      "measures",
+      "measurement",
+      "measurements",
+      "dimensions",
+      "diameter",
+      "duration",
+      "direction",
+      "directions",
+      "instructions",
+      "instruction"
+    ],
+    "stability": 0.7390109890109889,
+    "flow_best": 0.4670087715516551,
+    "n_active": 8,
+    "best_layer": 10,
+    "active_layers": [
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      32
+    ]
+  },
+  {
+    "words_cyclic": [
+      "music",
+      "dance",
+      "Music",
+      "musical",
+      "Dance",
+      "Musical",
+      "Author",
+      "author",
+      "authors",
+      "writers",
+      "writer",
+      "artists",
+      "artist",
+      "poet",
+      "poem",
+      "poetry"
+    ],
+    "stability": 0.7306818181818182,
+    "flow_best": 0.444176683445453,
+    "n_active": 11,
+    "best_layer": 14,
+    "active_layers": [
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30
+    ]
+  },
+  {
+    "words_cyclic": [
+      "write",
+      "Write",
+      "writing",
+      "Writing",
+      "writers",
+      "writer",
+      "Author",
+      "authors",
+      "author",
+      "readers",
+      "reader",
+      "written",
+      "wrote",
+      "writes"
+    ],
+    "stability": 0.7261904761904763,
+    "flow_best": 0.5128949656797445,
+    "n_active": 4,
+    "best_layer": 8,
+    "active_layers": [
+      8,
+      10,
+      12,
+      14
+    ]
+  },
+  {
+    "words_cyclic": [
+      "Option",
+      "option",
+      "Options",
+      "options",
+      "choices",
+      "choice",
+      "selection",
+      "Selection",
+      "collection",
+      "collections",
+      "Collection",
+      "alternate",
+      "alternative",
+      "alternatives"
+    ],
+    "stability": 0.7261904761904762,
+    "flow_best": 0.40807623882480454,
+    "n_active": 4,
+    "best_layer": 12,
+    "active_layers": [
+      8,
+      10,
+      12,
+      14
+    ]
+  },
+  {
+    "words_cyclic": [
+      "price",
+      "prices",
+      "rates",
+      "rate",
+      "ratings",
+      "rating",
+      "ranking",
+      "ranked",
+      "ranks",
+      "rank",
+      "Rank",
+      "Cost",
+      "cost",
+      "Price",
+      "costs"
+    ],
+    "stability": 0.725,
+    "flow_best": 0.492181322826841,
+    "n_active": 16,
+    "best_layer": 10,
+    "active_layers": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32
+    ]
+  },
+  {
+    "words_cyclic": [
+      "fingers",
+      "hands",
+      "minds",
+      "heads",
+      "hearts",
+      "faces",
+      "ears",
+      "eyes",
+      "lips"
+    ],
+    "stability": 0.7222222222222223,
+    "flow_best": 0.38331308337046344,
+    "n_active": 4,
+    "best_layer": 16,
+    "active_layers": [
+      2,
+      4,
+      14,
+      16
+    ]
+  },
+  {
+    "words_cyclic": [
+      "items",
+      "item",
+      "Items",
+      "Item",
+      "Product",
+      "product",
+      "products"
+    ],
+    "stability": 0.7142857142857143,
+    "flow_best": 0.42752895953437564,
+    "n_active": 3,
+    "best_layer": 32,
+    "active_layers": [
+      10,
+      12,
+      32
+    ]
+  },
+  {
+    "words_cyclic": [
+      "Flow",
+      "Stream",
+      "stream",
+      "streams",
+      "streaming",
+      "flows",
+      "flow"
+    ],
+    "stability": 0.7142857142857143,
+    "flow_best": 0.3818130852168933,
+    "n_active": 3,
+    "best_layer": 8,
+    "active_layers": [
+      8,
+      12,
+      14
+    ]
+  },
+  {
+    "words_cyclic": [
+      "Something",
+      "Everything",
+      "Nothing",
+      "everything",
+      "nothing",
+      "anything",
+      "something"
+    ],
+    "stability": 0.7142857142857142,
+    "flow_best": 0.4949111673525332,
+    "n_active": 5,
+    "best_layer": 32,
+    "active_layers": [
+      6,
+      8,
+      10,
+      12,
+      32
+    ]
+  },
+  {
+    "words_cyclic": [
+      "signal",
+      "signals",
+      "messages",
+      "message",
+      "Message",
+      "texts",
+      "text",
+      "Text",
+      "Sign",
+      "sign",
+      "signs"
+    ],
+    "stability": 0.709090909090909,
+    "flow_best": 0.40684187988857684,
+    "n_active": 5,
+    "best_layer": 14,
+    "active_layers": [
+      10,
+      12,
+      14,
+      16,
+      32
+    ]
+  },
+  {
+    "words_cyclic": [
+      "lower",
+      "Lower",
+      "Upper",
+      "upper",
+      "Inner",
+      "inner",
+      "outer",
+      "internal",
+      "External",
+      "external",
+      "large",
+      "long",
+      "Long",
+      "low",
+      "Low"
+    ],
+    "stability": 0.7018181818181819,
+    "flow_best": 0.5314823739078404,
+    "n_active": 11,
+    "best_layer": 12,
+    "active_layers": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      32
+    ]
+  },
+  {
+    "words_cyclic": [
+      "User",
+      "user",
+      "consumer",
+      "Customer",
+      "customer",
+      "Client",
+      "client",
+      "customers",
+      "clients",
+      "users",
+      "Users"
+    ],
+    "stability": 0.6883116883116882,
+    "flow_best": 0.44721212149891765,
+    "n_active": 8,
+    "best_layer": 18,
+    "active_layers": [
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30
+    ]
+  },
+  {
+    "words_cyclic": [
+      "ladies",
+      "guys",
+      "boys",
+      "Boys",
+      "boy",
+      "Boy",
+      "girls",
+      "Girls",
+      "girl",
+      "Girl",
+      "Lady",
+      "lady"
+    ],
+    "stability": 0.675,
+    "flow_best": 0.41519601861552474,
+    "n_active": 5,
+    "best_layer": 14,
+    "active_layers": [
+      4,
+      6,
+      8,
+      14,
+      22
+    ]
+  },
+  {
+    "words_cyclic": [
+      "nations",
+      "districts",
+      "countries",
+      "country",
+      "district",
+      "county",
+      "County",
+      "Country",
+      "District",
+      "Nations",
+      "Nation",
+      "nation"
+    ],
+    "stability": 0.6666666666666666,
+    "flow_best": 0.4008287389794,
+    "n_active": 4,
+    "best_layer": 32,
+    "active_layers": [
+      10,
+      12,
+      16,
+      32
+    ]
+  },
+  {
+    "words_cyclic": [
+      "committee",
+      "conference",
+      "tradition",
+      "history",
+      "concert",
+      "convention",
+      "convenient",
+      "historic",
+      "conventional",
+      "medieval",
+      "classic",
+      "traditional",
+      "classical",
+      "historical",
+      "Historical",
+      "Classic",
+      "Historic",
+      "Conference",
+      "Convention",
+      "Committee",
+      "History"
+    ],
+    "stability": 0.6616161616161615,
+    "flow_best": 0.551884804186072,
+    "n_active": 12,
+    "best_layer": 32,
+    "active_layers": [
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      28,
+      32
+    ]
+  },
+  {
+    "words_cyclic": [
+      "strip",
+      "snap",
+      "rip",
+      "tap",
+      "rap",
+      "Rap",
+      "Lap",
+      "lap",
+      "Lip",
+      "lip",
+      "dip",
+      "clip",
+      "tip",
+      "chip",
+      "trip"
+    ],
+    "stability": 0.6533333333333334,
+    "flow_best": 0.42898379728330543,
+    "n_active": 6,
+    "best_layer": 4,
+    "active_layers": [
+      4,
+      6,
+      14,
+      16,
+      26,
+      30
+    ]
+  },
+  {
+    "words_cyclic": [
+      "bow",
+      "Bow",
+      "Bag",
+      "bag",
+      "Box",
+      "box",
+      "boxes",
+      "blocks",
+      "block",
+      "Block",
+      "balls",
+      "ball",
+      "Ball"
+    ],
+    "stability": 0.6517094017094016,
+    "flow_best": 0.3962756636512874,
+    "n_active": 9,
+    "best_layer": 18,
+    "active_layers": [
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32
+    ]
+  },
+  {
+    "words_cyclic": [
+      "Later",
+      "latter",
+      "younger",
+      "older",
+      "oldest",
+      "earliest",
+      "earlier",
+      "later"
+    ],
+    "stability": 0.625,
+    "flow_best": 0.47525159649525317,
+    "n_active": 5,
+    "best_layer": 6,
+    "active_layers": [
+      6,
+      8,
+      12,
+      14,
+      16
+    ]
+  },
+  {
+    "words_cyclic": [
+      "women",
+      "Women",
+      "girls",
+      "Girls",
+      "boys",
+      "Boys",
+      "Boy",
+      "boy",
+      "Girl",
+      "girl",
+      "woman",
+      "Woman"
+    ],
+    "stability": 0.6180555555555557,
+    "flow_best": 0.38749711489256294,
+    "n_active": 9,
+    "best_layer": 24,
+    "active_layers": [
+      4,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32
+    ]
+  },
+  {
+    "words_cyclic": [
+      "starts",
+      "started",
+      "begins",
+      "began",
+      "begun",
+      "begin",
+      "Begin",
+      "beginning",
+      "Starting",
+      "ending",
+      "starting"
+    ],
+    "stability": 0.6136363636363636,
+    "flow_best": 0.5162025113603803,
+    "n_active": 8,
+    "best_layer": 18,
+    "active_layers": [
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      28
+    ]
+  },
+  {
+    "words_cyclic": [
+      "Term",
+      "term",
+      "terms",
+      "Expression",
+      "expression",
+      "phrase",
+      "sentence",
+      "sentences",
+      "letters",
+      "letter",
+      "words",
+      "word",
+      "Word"
+    ],
+    "stability": 0.6,
+    "flow_best": 0.46934118467292607,
+    "n_active": 5,
+    "best_layer": 14,
+    "active_layers": [
+      8,
+      10,
+      14,
+      16,
+      32
+    ]
+  }
+]

@@ -1,0 +1,25 @@
+# environments / caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+.DS_Store
+.claude/
+
+# large data / model binaries (code, figures, JSON, and writeups are kept)
+*.pt
+*.pth
+*.npy
+*.npz
+*.safetensors
+*.bin
+*.ckpt
+
+# copyrighted paper PDFs
+papers/
+*.pdf
+
+# logs
+*.log

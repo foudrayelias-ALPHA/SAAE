@@ -1,0 +1,17 @@
+{
+  "best_layer": 8,
+  "verdict": "PRODUCT TORUS T\u00b2 \u2014 independent orthogonal circles (month\u22a5day), each invariant to the other",
+  "plan_m": 0.4983843914809373,
+  "plan_d": 0.6905212774365718,
+  "order_m": 1.0,
+  "order_d": 1.0,
+  "min_angle": 83.72168090512265,
+  "max_angle": 88.38907471569536,
+  "holonomy": 1.0,
+  "factorization": {
+    "M|month": 0.999975949059825,
+    "M|day": 1.6218698994485692e-05,
+    "D|day": 0.9999807766967028,
+    "D|month": 3.3330521543306624e-05
+  }
+}

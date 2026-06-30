@@ -1,0 +1,14 @@
+{
+  "id": "foudrayelias/saae-phase6-causal",
+  "title": "saae-phase6-causal",
+  "code_file": "causal.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "kernel_sources": [],
+  "model_sources": [],
+  "competition_sources": []
+}

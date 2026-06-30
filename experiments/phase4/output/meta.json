@@ -1,0 +1,41 @@
+{
+  "model": "NousResearch/Llama-2-7b-hf",
+  "months": [
+    "January",
+    "February",
+    "March",
+    "April",
+    "May",
+    "June",
+    "July",
+    "August",
+    "September",
+    "October",
+    "November",
+    "December"
+  ],
+  "days": [
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday",
+    "Saturday",
+    "Sunday"
+  ],
+  "n_cells": 84,
+  "n_templates": 10,
+  "shape": [
+    84,
+    2,
+    33,
+    4096
+  ],
+  "layers": 33,
+  "positions": [
+    "day_token",
+    "month_token"
+  ],
+  "aggregation": "template_mean",
+  "grid": "independent 12x7"
+}

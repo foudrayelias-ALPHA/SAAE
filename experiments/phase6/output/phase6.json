@@ -1,0 +1,74 @@
+{
+  "months@L5": {
+    "winding": 1.0000000000000002,
+    "tangent_energy": 0.005087935148053071,
+    "salience": 0.4628528134769191,
+    "energy_uniformity": 0.07926390217251778,
+    "functional": true,
+    "eps": 0.3498475253582001
+  },
+  "metals@L5": {
+    "winding": 0.0,
+    "tangent_energy": 0.0015932086901989672,
+    "salience": 0.9797910678878929,
+    "energy_uniformity": 0.23862190263368843,
+    "functional": false,
+    "eps": 0.763593316078186
+  },
+  "random@L5": {
+    "winding": 1.0,
+    "tangent_energy": 0.0020407456117850623,
+    "salience": 1.6087187949883717,
+    "energy_uniformity": 0.03358412820179779,
+    "functional": true,
+    "eps": 0.906041145324707
+  },
+  "months@L8": {
+    "winding": 1.0,
+    "tangent_energy": 0.0006582184372052399,
+    "salience": 0.40601203023885546,
+    "energy_uniformity": -0.20905887880093021,
+    "functional": true,
+    "eps": 0.49712663888931274
+  },
+  "metals@L8": {
+    "winding": 2.1203697876423444e-16,
+    "tangent_energy": 0.000582507576090343,
+    "salience": 0.9514115210378017,
+    "energy_uniformity": 0.28546567872570117,
+    "functional": false,
+    "eps": 0.9876710772514343
+  },
+  "random@L8": {
+    "winding": 1.0,
+    "tangent_energy": 0.00045268755960984215,
+    "salience": 1.4767365483796613,
+    "energy_uniformity": 0.22726052873325053,
+    "functional": true,
+    "eps": 1.2250031232833862
+  },
+  "months@L11": {
+    "winding": 0.9999999999999997,
+    "tangent_energy": 0.00017057338268356215,
+    "salience": 0.41239338118095964,
+    "energy_uniformity": 0.14762576768869273,
+    "functional": true,
+    "eps": 0.7092729210853577
+  },
+  "metals@L11": {
+    "winding": 1.0,
+    "tangent_energy": 0.0001336689638305353,
+    "salience": 0.992892351766521,
+    "energy_uniformity": 0.36827791490837725,
+    "functional": true,
+    "eps": 1.2612624168395996
+  },
+  "random@L11": {
+    "winding": 1.0,
+    "tangent_energy": 7.383922219835105e-05,
+    "salience": 0.7289794008618696,
+    "energy_uniformity": 0.5829549996242456,
+    "functional": true,
+    "eps": 1.491003394126892
+  }
+}

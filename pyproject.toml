@@ -1,0 +1,27 @@
+[project]
+name = "saae"
+version = "0.0.0"
+description = "Sparse Atlas Autoencoder — manifold-native featurization via flows (Phase 0)"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "matplotlib>=3.8",
+    "networkx>=3.2",
+]
+
+[project.optional-dependencies]
+# torch is only needed from milestone 0b onward (encoder/decoder/loss); 0a is pure NumPy.
+model = ["torch>=2.2"]
+dev = ["pytest>=8.0"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/saae"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
